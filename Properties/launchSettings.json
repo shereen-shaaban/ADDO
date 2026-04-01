@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ADOday2": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
