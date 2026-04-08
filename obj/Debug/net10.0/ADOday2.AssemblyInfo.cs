@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ADOday2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+git [assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+96d2c6001702859298afd4c695117da94bec25bf")]
 [assembly: System.Reflection.AssemblyProductAttribute("ADOday2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ADOday2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
